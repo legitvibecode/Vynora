@@ -31,7 +31,7 @@ At startup, Vynora reads **only the operating-system locale** to choose the inte
 - Russian system locale → Russian interface.
 - Any other locale → English interface.
 
-The app uses Tauri's OS plugin with the single permission `os:allow-locale`. It does not request the plugin's broad `os:default` permission set and does not read the computer name, OS version, device model, or other system details for language selection. The locale is used locally and is not sent to Vynora or any server.
+The app uses Tauri's OS plugin with the single permission `os:allow-locale`. It does not request the plugin's broad `os:default` permission set and does not read the computer name, OS version, device model, or other system details for language selection. The locale is used locally and is not sent to Vynora or any server. There is no manual language selector; the operating-system locale determines the interface language.
 
 Vynora does not include hidden telemetry, analytics, advertising trackers, or remote font loading. The library and preferences are stored locally.
 
@@ -89,7 +89,7 @@ Vynora собирает локальную музыку в одном настр
 - Русская системная локаль → русский интерфейс.
 - Любая другая локаль → английский интерфейс.
 
-Для этого используется OS-плагин Tauri с единственным разрешением `os:allow-locale`. Приложение не запрашивает широкое разрешение `os:default` и не считывает имя компьютера, версию ОС, модель устройства или другие системные сведения для выбора языка. Локаль используется только внутри приложения и никуда не отправляется.
+Для этого используется OS-плагин Tauri с единственным разрешением `os:allow-locale`. Приложение не запрашивает широкое разрешение `os:default` и не считывает имя компьютера, версию ОС, модель устройства или другие системные сведения для выбора языка. Локаль используется только внутри приложения и никуда не отправляется. Ручного переключателя языка нет: язык интерфейса определяется системной локалью.
 
 В Vynora нет скрытой телеметрии, аналитики, рекламных трекеров или удалённой загрузки шрифтов. Медиатека и настройки хранятся локально.
 
