@@ -2,14 +2,20 @@
 name = "vynora"
 version = "0.7.0"
 description = "Vynora — your music, your rules."
+license = "GPL-3.0-only"
 authors = ["Vynora contributors"]
 edition = "2021"
+
+[lib]
+name = "vynora_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = [] }
-
-[features]
-custom-protocol = ["tauri/custom-protocol"]
+tauri-plugin-dialog = "2"
+rodio = { version = "0.23", features = ["symphonia-all"] }
+discord-rich-presence = "1.2"
+serde = { version = "1", features = ["derive"] }
