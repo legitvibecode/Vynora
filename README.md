@@ -2,71 +2,65 @@
 
 **Your music. Your rules.** 💜
 
-Vynora is an open-source, portable music player concept built around a customizable purple Liquid Glass interface, local playback, and user-controlled music integrations.
+Vynora is an open-source Windows music player built around a purple Liquid Glass interface, a local-first library, and optional integrations you control.
 
-> Current development version: **0.7.0** — early development. Features and integrations are still being built.
+> Development version: **0.7.0**. This is an early development build, not a finished multi-platform streaming client.
 
-## What is in 0.7.0
+## Included in 0.7.0
 
-- Purple Liquid Glass-inspired desktop interface.
-- Local audio import and playback.
-- Basic playback controls, seeking, and volume.
-- Initial library view.
-- Appearance accent customization.
-- Tauri 2 + React + TypeScript foundation.
-- No analytics or telemetry code included.
+- Rust desktop core using Tauri 2.
+- Local audio playback using Rodio and Symphonia.
+- Native file picker for MP3, FLAC, WAV, OGG, M4A/AAC and Opus.
+- Play, pause, next, previous, seek and volume.
+- Local library and favorites.
+- Adjustable purple accent color.
+- Optional Discord Rich Presence, off by default.
+- Windows x64 packaging script producing `vynora-win64.zip`.
 
-## Privacy principles
+## Discord Rich Presence
 
-- No hidden telemetry, analytics, advertising trackers, or remote font dependencies.
-- No listening-history uploads.
-- Network connections should only be introduced when required for a user-requested feature, such as a music provider integration or an explicit update check.
-- Provider authentication must be explicit and documented.
-- Credentials and tokens must not be logged or committed.
-- Privacy claims must be verifiable from the source code.
+Create a Discord application, copy its numeric Application ID into Settings, and enable Rich Presence. Discord's desktop app must be running. When enabled, the current title and artist are sent to the local Discord client through IPC. Turning the setting off clears the activity and closes the connection. Vynora does not send this information to a Vynora server.
 
-Vynora aims to keep personal music and settings on the user's device. A future integration may communicate with its selected provider; each such connection will be documented before it is introduced.
+## Privacy
 
-## Music providers
+- No analytics, telemetry, advertising trackers, or remote font loading are included.
+- No listening history or local audio files are uploaded by Vynora.
+- Discord Rich Presence is optional and disabled by default.
+- Future provider integrations must be explicit, use permitted APIs/SDKs/embeds, and document what each provider receives.
+- Vynora will not bypass DRM, subscriptions, access controls, or platform restrictions.
 
-Vynora is being designed around independent provider integrations. Each provider must use an officially supported API, SDK, embed, or other permitted playback method. Provider availability, account requirements, and playback capabilities depend on that service.
+A provider integration may communicate with the provider selected by the user. This is separate from hidden Vynora telemetry, which is not part of this project.
 
-Vynora will not bypass DRM, subscriptions, access controls, or platform restrictions.
+## Build on Windows x64
 
-## Development
+Requirements: Windows 10/11 x64, Node.js 22, Rust stable, Microsoft C++ Build Tools (MSVC), and WebView2 Runtime.
 
-Requirements:
-- Node.js 20.19+ (or a compatible newer release)
-- npm
-- Rust stable
-- Tauri 2 prerequisites for your operating system
-
-Install dependencies:
-
-```bash
+```powershell
 npm install
+npm run dev:desktop
 ```
 
-Run the desktop development build:
+Build the portable Windows ZIP:
 
-```bash
-npm run tauri dev
+```powershell
+npm run build:win64
 ```
 
-Build the frontend:
+The archive contains Vynora.exe, README, and LICENSE. The WebView2 Runtime is required on the target system.
 
-```bash
-npm run build
-```
+## Current limitations
 
-## Project status
+- 0.7.0 plays local audio files; streaming providers are not implemented yet.
+- Track names currently come from file names; embedded tags and cover art will follow.
+- The library stores local paths. Moving a file can break its library entry.
+- Discord RPC requires a Discord Application ID and the Discord desktop app.
 
-Vynora 0.7.0 is an early foundation, not a finished music aggregator. Local playback and the initial interface are the first milestone. Provider integrations, persistent library management, portable Windows packaging, and expanded customization will follow.
+## Releases
+
+Release titles use only the version (starting with `0.7.0`). Windows asset name: `vynora-win64.zip`. Pushing a `0.7.*` tag triggers the Windows release workflow.
 
 ## License
 
-Vynora is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
-
----
+GNU General Public License v3.0. See [LICENSE](LICENSE).
 
 **Vynora — Your music. Your rules.**
