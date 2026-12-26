@@ -37,7 +37,7 @@ Vynora follows a **zero-telemetry, no-tracking** approach:
 
 - Vynora does not collect or transmit usage analytics, diagnostics, advertising identifiers, or personal profile data to the developer.
 - There are no Vynora user accounts and no Vynora-operated user-data servers.
-- The music library, favorites, preferences, nickname, and avatar are stored locally on the device.
+- The music library, favorites, and preferences are stored locally. Any future nickname and avatar settings will also remain local to the device.
 - No advertising trackers or remotely loaded fonts are included.
 
 Optional integrations are separate: when Discord Rich Presence is enabled, the current track information is sent directly to the local Discord desktop app, and Discord may process it under its own terms. Future music-provider integrations may send the information needed for the feature directly to the selected provider; this will be disclosed before use. Vynora does not receive this information.
