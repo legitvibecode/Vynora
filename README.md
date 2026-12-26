@@ -33,7 +33,16 @@ At startup, Vynora reads **only the operating-system locale** to choose the inte
 
 The app uses Tauri's OS plugin with the single permission `os:allow-locale`. It does not request the plugin's broad `os:default` permission set and does not read the computer name, OS version, device model, or other system details for language selection. The locale is used locally and is not sent to Vynora or any server. There is no manual language selector; the operating-system locale determines the interface language.
 
-Vynora does not include hidden telemetry, analytics, advertising trackers, or remote font loading. The library and preferences are stored locally.
+Vynora follows a **zero-telemetry, no-tracking** approach:
+
+- Vynora does not collect or transmit usage analytics, diagnostics, advertising identifiers, or personal profile data to the developer.
+- There are no Vynora user accounts and no Vynora-operated user-data servers.
+- The music library, favorites, preferences, nickname, and avatar are stored locally on the device.
+- No advertising trackers or remotely loaded fonts are included.
+
+Optional integrations are separate: when Discord Rich Presence is enabled, the current track information is sent directly to the local Discord desktop app, and Discord may process it under its own terms. Future music-provider integrations may send the information needed for the feature directly to the selected provider; this will be disclosed before use. Vynora does not receive this information.
+
+See [Privacy](PRIVACY.md) for the full project privacy statement.
 
 ### Discord Rich Presence
 
@@ -91,7 +100,16 @@ Vynora собирает локальную музыку в одном настр
 
 Для этого используется OS-плагин Tauri с единственным разрешением `os:allow-locale`. Приложение не запрашивает широкое разрешение `os:default` и не считывает имя компьютера, версию ОС, модель устройства или другие системные сведения для выбора языка. Локаль используется только внутри приложения и никуда не отправляется. Ручного переключателя языка нет: язык интерфейса определяется системной локалью.
 
-В Vynora нет скрытой телеметрии, аналитики, рекламных трекеров или удалённой загрузки шрифтов. Медиатека и настройки хранятся локально.
+Vynora придерживается принципов **Zero Telemetry и No Tracking**:
+
+- Vynora не собирает и не отправляет разработчику аналитику использования, диагностические данные, рекламные идентификаторы или данные локального профиля.
+- В Vynora нет пользовательских аккаунтов и собственных серверов для хранения пользовательских данных.
+- Медиатека, избранное, настройки, никнейм и аватар хранятся локально на устройстве.
+- В приложении нет рекламных трекеров и удалённой загрузки шрифтов.
+
+Необязательные интеграции работают отдельно: при включённом Discord Rich Presence сведения о текущем треке передаются локальному настольному приложению Discord, которое может обрабатывать их по собственным правилам. Будущие интеграции с музыкальными площадками могут напрямую передавать выбранному сервису данные, необходимые для работы функции; это будет объяснено до её использования. Vynora не получает эти сведения.
+
+Полное описание приведено в документе [Privacy](PRIVACY.md).
 
 ### Discord Rich Presence
 
