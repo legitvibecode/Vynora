@@ -10,25 +10,21 @@
     "frontendDist": "../dist"
   },
   "app": {
-    "windows": [
-      {
-        "title": "Vynora",
-        "width": 1240,
-        "height": 800,
-        "minWidth": 760,
-        "minHeight": 560,
-        "center": true,
-        "resizable": true,
-        "decorations": true,
-        "transparent": false,
-        "backgroundColor": "#100d18"
-      }
-    ],
+    "windows": [{
+      "title": "Vynora",
+      "width": 1320,
+      "height": 860,
+      "minWidth": 820,
+      "minHeight": 620,
+      "center": true,
+      "resizable": true,
+      "decorations": true,
+      "transparent": false,
+      "backgroundColor": "#100d18"
+    }],
     "security": {
       "csp": "default-src 'self'; img-src 'self' asset: data: blob:; media-src 'self' asset: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src ipc: http://ipc.localhost ws://127.0.0.1:1420"
     }
   },
-  "bundle": {
-    "active": false
-  }
+  "bundle": { "active": false }
 }
