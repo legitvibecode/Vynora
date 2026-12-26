@@ -1,9 +1,12 @@
-name: Windows x64 release
+name: Windows x64 build and release
 
 on:
   push:
+    branches:
+      - main
     tags:
       - "0.7.*"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,7 +26,15 @@ jobs:
       - name: Build and package Vynora
         shell: pwsh
         run: ./scripts/package-win64.ps1
+      - name: Upload Windows ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vynora-win64
+          path: vynora-win64.zip
+          if-no-files-found: error
+          retention-days: 7
       - name: Publish release asset
+        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           name: ${{ github.ref_name }}
