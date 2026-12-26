@@ -30,3 +30,12 @@ input[type=range]{accent-color:var(--accent);height:3px;cursor:pointer}.hidden-i
 .sidebar-divider{height:1px;background:var(--line);margin:22px 4px 18px}
 .sidebar-foot{font-size:8px;letter-spacing:1.2px;color:#786d86;margin:17px 5px 0}
 @media(max-width:620px){.track-type,.track-index{display:none}.app-id-input{width:100%}.track-main{gap:8px}.favorite-button{padding:5px}}
+
+.privacy-panel{border:1px solid #9c80c533;background:linear-gradient(135deg,#9b75c515,#ffffff05);border-radius:14px;padding:15px 16px;margin-top:10px}
+.privacy-panel-heading{display:flex;align-items:flex-start;gap:11px;color:#c5a7ed}
+.privacy-panel-heading svg{flex-shrink:0;margin-top:1px}
+.privacy-panel-heading b,.privacy-panel-heading span{display:block}
+.privacy-panel-heading b{font-size:12px;color:#eee4fa}
+.privacy-panel-heading span{font-size:10px;line-height:1.55;color:#a99db5;margin-top:4px}
+.privacy-panel ul{margin:13px 0 0;padding:0 0 0 18px;display:grid;gap:7px;color:#a99db5;font-size:10px;line-height:1.5}
+.privacy-panel li::marker{color:#c09be9}
