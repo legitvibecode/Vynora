@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  AudioLines, Disc3, Headphones, Heart, Home, ListMusic, Music2,
+  AudioLines, Disc3, Heart, Home, ListMusic, Music2,
   Pause, Play, Plus, Search, Settings2, SkipBack, SkipForward,
   SlidersHorizontal, Volume2, Waves, X, Upload, Radio, ShieldCheck
 } from "lucide-react";
