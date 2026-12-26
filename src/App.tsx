@@ -148,7 +148,7 @@ export default function App() {
       <div className="settings-section-label">{t.discordRichPresence}</div><div className="rpc-intro"><Headphones size={20}/><span><b>{t.shareListening}</b><small>{t.discordExplanation}</small></span></div>
       <div className="setting-row"><div><b>{t.discordAppId}</b><span>{t.discordAppIdHelp}</span></div><input className="app-id-input" value={prefs.discordAppId} onChange={e => patch({discordAppId:e.target.value.replace(/\D/g, "").slice(0,20)})} placeholder={t.applicationIdPlaceholder}/></div>
       <div className="rpc-actions"><button className={prefs.discordEnabled ? "rpc-toggle enabled" : "rpc-toggle"} onClick={() => void toggleRpc()}>{prefs.discordEnabled ? t.disableRpc : t.enableRpc}</button><span>{rpcStatus}</span></div>
-      <p className="settings-footnote">{t.discordPrivacy}</p><button className="done-button" onClick={() => setSettings(false)}>{t.done}</button>
+      <p className="settings-footnote">{t.discordPrivacy}</p>\n      <div className="settings-section-label">{t.privacyTitle}</div><div className="privacy-panel"><div className="privacy-panel-heading"><ShieldCheck size={20}/><div><b>{t.privacyHeadline}</b><span>{t.privacySummary}</span></div></div><ul><li>{t.privacyNoTelemetry}</li><li>{t.privacyLocalSettings}</li><li>{t.privacyNoAccounts}</li><li>{t.privacyThirdParty}</li></ul></div>\n      <button className="done-button" onClick={() => setSettings(false)}>{t.done}</button>
     </section></div>}
   </main>;
 }
