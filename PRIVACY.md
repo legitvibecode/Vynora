@@ -10,7 +10,7 @@ Vynora is a local-first Windows music player built around zero telemetry and no 
 
 The Vynora application does not send usage analytics, diagnostic reports, advertising identifiers, nickname, avatar, music-library contents, or preferences to the developer. The project does not operate Vynora user accounts or servers for collecting user data.
 
-The following information is stored locally on the user's device: music-library information, favorites, preferences, nickname, and avatar.
+The following information is stored locally on the user's device: music-library information, favorites, and preferences. Any future nickname and avatar settings will also remain local to the device.
 
 ### Optional third-party integrations
 
@@ -29,7 +29,7 @@ Vynora — локальный музыкальный плеер для Windows, 
 
 Приложение Vynora не отправляет разработчику аналитику использования, диагностические отчёты, рекламные идентификаторы, никнейм, аватар, содержимое медиатеки или настройки. Проект не предоставляет аккаунты Vynora и не использует собственные серверы для сбора пользовательских данных.
 
-Информация о медиатеке, избранное, настройки, никнейм и аватар хранятся локально на устройстве пользователя.
+Информация о медиатеке, избранное и настройки хранятся локально на устройстве пользователя. Будущие настройки никнейма и аватара также останутся локальными.
 
 ### Необязательные сторонние интеграции
 
