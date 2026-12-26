@@ -27,7 +27,7 @@ export const COPY = {
     done: "Done", desktopOnly: "Run Vynora as the desktop app to use the native Rust audio engine.",
     filePickerDesktopOnly: "The native file picker is available in the Windows desktop build.",
     addMusicDialog: "Add music to Vynora", audioFiles: "Audio", localFile: "Local file",
-    discordOff: "Discord Rich Presence is off", discordDesktopOnly: "Discord RPC is available in the desktop app.",
+    privacyTitle: "PRIVACY & DATA", privacyHeadline: "No Vynora telemetry", privacySummary: "Vynora does not run analytics or send usage data to its developer.", privacyNoTelemetry: "No built-in analytics, advertising trackers or telemetry.", privacyLocalSettings: "Your library and preferences are stored locally on this device.", privacyNoAccounts: "No Vynora account or Vynora-operated profile server.", privacyThirdParty: "External services such as Discord or music providers may process data under their own policies.",\n    discordOff: "Discord Rich Presence is off", discordDesktopOnly: "Discord RPC is available in the desktop app.",
     discordInvalidId: "Enter the numeric Discord Application ID first.", discordConnected: "Discord Rich Presence connected"
   },
   ru: {
@@ -58,7 +58,7 @@ export const COPY = {
     done: "Готово", desktopOnly: "Запусти Vynora как приложение для Windows, чтобы использовать аудиодвижок на Rust.",
     filePickerDesktopOnly: "Выбор файлов доступен в настольной версии для Windows.",
     addMusicDialog: "Добавить музыку в Vynora", audioFiles: "Аудио", localFile: "Локальный файл",
-    discordOff: "Discord Rich Presence выключен", discordDesktopOnly: "Discord RPC доступен в настольной версии приложения.",
+    privacyTitle: "ПРИВАТНОСТЬ И ДАННЫЕ", privacyHeadline: "Vynora без телеметрии", privacySummary: "Vynora не использует аналитику и не отправляет разработчику данные об использовании.", privacyNoTelemetry: "Нет встроенной аналитики, рекламных трекеров и телеметрии.", privacyLocalSettings: "Медиатека и настройки хранятся локально на этом устройстве.", privacyNoAccounts: "Нет аккаунтов Vynora и серверов профилей под управлением Vynora.", privacyThirdParty: "Внешние сервисы, например Discord и музыкальные площадки, могут обрабатывать данные по собственным правилам.",\n    discordOff: "Discord Rich Presence выключен", discordDesktopOnly: "Discord RPC доступен в настольной версии приложения.",
     discordInvalidId: "Сначала введи числовой Discord Application ID.", discordConnected: "Discord Rich Presence подключён"
   }
 } as const;
