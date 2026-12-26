@@ -64,3 +64,7 @@ Release titles use only the version (starting with `0.7.0`). Windows asset name:
 GNU General Public License v3.0. See [LICENSE](LICENSE).
 
 **Vynora — Your music. Your rules.**
+
+### Windows ZIP packaging
+
+Run `npm run build:win64` in PowerShell. This invokes `scripts/package-win64.ps1`, builds the native executable and writes `vynora-win64.zip` at the repository root. The release workflow runs the same script for `0.7.*` tags.
