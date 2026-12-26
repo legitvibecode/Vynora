@@ -6,6 +6,7 @@ use std::sync::Mutex;
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_os::init())
         .manage(Mutex::new(audio::AudioEngine::default()))
         .manage(Mutex::new(rpc::RpcEngine::default()))
         .invoke_handler(tauri::generate_handler![
